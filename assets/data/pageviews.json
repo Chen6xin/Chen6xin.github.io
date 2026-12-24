@@ -1,13 +1,9 @@
 {
-  "updated_at": "2026-12-23T21:37:45Z",
+  "updated_at": "2026-12-24T08:57:21Z",
   "source": "GoatCounter",
   "site": "https://chen6xin.goatcounter.com",
-  "total": 24,
+  "total": 25,
   "days": [
-    {
-      "date": "2025-12-18",
-      "count": 0
-    },
     {
       "date": "2025-12-19",
       "count": 0
@@ -1490,6 +1486,10 @@
     },
     {
       "date": "2026-12-24",
+      "count": 1
+    },
+    {
+      "date": "2026-12-25",
       "count": 0
     }
   ]
